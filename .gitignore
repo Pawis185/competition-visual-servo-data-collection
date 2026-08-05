@@ -1,0 +1,16 @@
+.references/
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+episodes/
+collected_data/
+.a2_recorder.pid
+*.mcap
+*.mkv
+*.h265
+*.mp4
+*.bag

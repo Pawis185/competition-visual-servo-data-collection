@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "competition-visual-servo-data-collection"
+version = "0.1.0"
+requires-python = ">=3.10"
+dependencies = ["PyYAML>=6.0", "mcap>=1.2.0"]
+
+[project.optional-dependencies]
+dev = ["pytest>=8.0", "ruff>=0.5", "mypy>=1.10"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests", "a2_data_collection/tests"]
+markers = ["ros2: requires ROS 2 Humble and is skipped when unavailable"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py310"
+exclude = [".references", "x1_data_collection/data_collection", "x1_data_collection/convert_to_lerobot.py", "x1_data_collection/convert_to_lerobot_async.py", "x1_data_collection/data_viz.py"]
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B"]
+
+[tool.setuptools.packages.find]
+include = ["common*", "x1_data_collection*", "a2_data_collection*"]
+exclude = ["tests*"]

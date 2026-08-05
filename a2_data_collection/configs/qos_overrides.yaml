@@ -1,0 +1,14 @@
+/tf:
+  reliability: best_effort
+  durability: volatile
+  history: keep_last
+  depth: 100
+/tf_static:
+  reliability: reliable
+  durability: transient_local
+  history: keep_all
+/aima/hal/rgbd_camera/head_front/depth:
+  reliability: best_effort
+  durability: volatile
+  history: keep_last
+  depth: 10

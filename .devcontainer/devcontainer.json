@@ -1,0 +1,11 @@
+{
+  "name": "competition-data-collection",
+  "build": {"dockerfile": "Dockerfile", "context": ".."},
+  "workspaceFolder": "/workspaces/data_collection",
+  "customizations": {
+    "vscode": {
+      "extensions": ["ms-python.python", "ms-iot.vscode-ros", "charliermarsh.ruff"]
+    }
+  },
+  "postCreateCommand": "python3 -m pip install -e '.[dev]'"
+}

@@ -1,0 +1,29 @@
+robot_model: A2 Ultra v2.1
+required_video_topics:
+  head_front:
+    topic: /aima/hal/rgbd_camera/head_front/color/h265
+    output: videos/head_front.h265
+    required: true
+  hand_left:
+    topic: /aima/hal/rgbd_camera/hand_left/color/h265
+    output: videos/hand_left.h265
+    required: true
+  hand_right:
+    topic: /aima/hal/rgbd_camera/hand_right/color/h265
+    output: videos/hand_right.h265
+    required: true
+required_mcap_topics:
+  - /aima/hal/rgbd_camera/head_front/depth
+  - /motion/control/arm_joint_state
+  - /motion/control/hand_joint_state
+  - /motion/control/neck_joint_state
+  - /motion/control/waist_state
+  - /motion/control/arm_joint_command
+  - /motion/control/hand_joint_command
+  - /motion/control/neck_joint_command
+  - /tf
+  - /tf_static
+optional_mcap_topics:
+  - /body_drive/imu/data
+waist_compatibility_candidates:
+  - /motion/control/waist_state/pb_3Aaimdk_2Eprotocol_2EWaistMoveValue
